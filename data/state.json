@@ -1,0 +1,387 @@
+{
+  "activeStrategy": "trend_rider",
+  "env": "demo",
+  "botStatus": "stopped",
+  "entriesPaused": false,
+  "pauseReason": null,
+  "pausedUntil": null,
+  "settings": {
+    "strategyMode": "trend_rider",
+    "enabledPairs": {
+      "BTCUSDT": true,
+      "ETHUSDT": true,
+      "SOLUSDT": true
+    },
+    "donchianEntryLength": 20,
+    "donchianExitLength": 10,
+    "atrPeriod": 14,
+    "atrMultiplier": 3,
+    "emaRegimeLength": 200,
+    "adxPeriod": 14,
+    "adxThreshold": 20,
+    "entryTimeframe": "240",
+    "regimeTimeframe": "D",
+    "superTrendAtrPeriod": 10,
+    "superTrendMultiplier": 3,
+    "riskPerTradePct": 1,
+    "leverageCap": 3,
+    "maxOpenPositions": 2,
+    "dailyLossLimitPct": 3,
+    "maxConsecutiveLosses": 3,
+    "consecutiveLossPauseHours": 24,
+    "stopOutCooldownCandles": 3,
+    "liveMaxPositionUsd": 1000,
+    "feeRatePct": 0.055,
+    "slippagePct": 0.05
+  },
+  "dayRiderSettings": {
+    "enabledPairs": {
+      "BTCUSDT": true,
+      "ETHUSDT": true,
+      "SOLUSDT": true
+    },
+    "mode": "A",
+    "sessionStartHourUtc": 7,
+    "sessionEndHourUtc": 21,
+    "openingRangeStartHourUtc": 9,
+    "openingRangeStartMinuteUtc": 0,
+    "emaFastPeriod": 50,
+    "emaSlowPeriod": 200,
+    "emaPullbackPeriod": 20,
+    "atrPeriod": 14,
+    "rsiPeriod": 14,
+    "pullbackAtrTolerance": 0.25,
+    "rsiLongMin": 40,
+    "rsiLongMax": 70,
+    "rsiShortMin": 30,
+    "rsiShortMax": 60,
+    "volumeAvgPeriod": 20,
+    "maxOpeningRangeAtrMult": 1.5,
+    "stopAtrMult": 1.5,
+    "trailAtrMult": 1.5,
+    "partialTakeProfitR": 1,
+    "hardTargetR": 2.5,
+    "maxHoldHours": 12,
+    "takerFeePct": 0.055,
+    "slippagePct": 0.03,
+    "minStopCostMultiple": 3,
+    "preferLimitEntry": true,
+    "limitFallbackCandles": 2,
+    "riskPerTradePct": 0.5,
+    "maxTradesPerDay": 3,
+    "maxConsecutiveLosses": 2,
+    "dailyLossLimitPct": 2,
+    "maxOpenPerSymbol": 1,
+    "maxOpenTotal": 2,
+    "leverageCap": 3,
+    "liveMaxPositionUsd": 1000
+  },
+  "dayRiderDailyStats": {
+    "dateUtc": "2026-12-21",
+    "tradesToday": 0,
+    "consecutiveLossesToday": 0,
+    "dailyStartingBalance": 61320.27779197,
+    "realizedPnlToday": 0,
+    "dailyLossUsedPct": 0,
+    "lockedForDay": false,
+    "lockReason": null,
+    "orbTakenLong": {},
+    "orbTakenShort": {}
+  },
+  "dayRiderTrackedPositions": {},
+  "pendingLimitOrders": {},
+  "telegramPrefs": {
+    "tradeOpened": true,
+    "stopLossMoved": true,
+    "tradeClosed": true,
+    "botLifecycle": true,
+    "warningsErrors": true,
+    "dailySummary": true,
+    "heartbeat": true
+  },
+  "lastDailySummaryDate": "2026-12-21",
+  "lastTelegramSentAt": 1797824035202,
+  "dailyStartingBalance": 61320.27779197,
+  "dailyBaselineDate": "2026-12-21",
+  "consecutiveLosses": 0,
+  "trackedPositions": {},
+  "cooldowns": {},
+  "lastEvaluatedCandleTime": {
+    "BTCUSDT": 1797796800000,
+    "ETHUSDT": 1797796800000,
+    "SOLUSDT": 1797796800000
+  },
+  "lastDayRiderEvaluatedCandleTime": {
+    "BTCUSDT": 1797822900000,
+    "ETHUSDT": 1797822900000,
+    "SOLUSDT": 1797822900000
+  },
+  "logs": [
+    {
+      "id": "1797824034308-hofp07",
+      "timestamp": 1797824034308,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Strategy switched to Trend Rider (4H-1D). Subscriptions and schedule updated."
+    },
+    {
+      "id": "1797823990744-1018jt",
+      "timestamp": 1797823990744,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Day Rider backtest finished (Mode both, BTCUSDT+ETHUSDT+SOLUSDT, 90d): 212 trades, net -22.09% (gross +2.57%), Avg R -0.23R."
+    },
+    {
+      "id": "1797823987513-yozyfe",
+      "timestamp": 1797823987513,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Backtest finished (Trend Rider, BTCUSDT+ETHUSDT+SOLUSDT, 2y): 149 trades, +16.04% return, max DD 12.70%."
+    },
+    {
+      "id": "1797823960945-ndu809",
+      "timestamp": 1797823960945,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Strategy switched to Day Rider (15m-1H). Subscriptions and schedule updated."
+    },
+    {
+      "id": "1797823937407-4gxk61",
+      "timestamp": 1797823937407,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Day Rider backtest finished (Mode both, BTCUSDT+ETHUSDT+SOLUSDT, 90d): 212 trades, net -22.09% (gross +2.57%), Avg R -0.23R."
+    },
+    {
+      "id": "1797823928761-xe8ety",
+      "timestamp": 1797823928761,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Day Rider backtest finished (Mode A, BTCUSDT+ETHUSDT+SOLUSDT, 90d): 209 trades, net -22.72% (gross +1.71%), Avg R -0.24R."
+    },
+    {
+      "id": "1797823928583-c8e17p",
+      "timestamp": 1797823928583,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Day Rider backtest finished (Mode A, BTCUSDT+ETHUSDT+SOLUSDT, 90d): 209 trades, net -22.72% (gross +1.71%), Avg R -0.24R."
+    },
+    {
+      "id": "1797823905261-ylo063",
+      "timestamp": 1797823905261,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Strategy switched to Trend Rider (4H-1D). Subscriptions and schedule updated."
+    },
+    {
+      "id": "1797823901243-t34jzn",
+      "timestamp": 1797823901243,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Strategy switched to Day Rider (15m-1H). Subscriptions and schedule updated."
+    },
+    {
+      "id": "1797823893080-kyfz4u",
+      "timestamp": 1797823893080,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Telegram command polling active."
+    },
+    {
+      "id": "1797823892880-dh4ux3",
+      "timestamp": 1797823892880,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Bybit DEMO private WebSocket connected and authenticated."
+    },
+    {
+      "id": "1797823892628-05fwcg",
+      "timestamp": 1797823892628,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Bybit public WebSocket connected (tickers + 240/D klines)."
+    },
+    {
+      "id": "1797823427961-er8jhe",
+      "timestamp": 1797823427961,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Telegram notification preferences updated."
+    },
+    {
+      "id": "1797823427512-n32ep8",
+      "timestamp": 1797823427512,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Telegram notification preferences updated."
+    },
+    {
+      "id": "1797823397597-kj9fys",
+      "timestamp": 1797823397597,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Telegram command polling active."
+    },
+    {
+      "id": "1797823396990-tmltve",
+      "timestamp": 1797823396990,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Bybit DEMO private WebSocket connected and authenticated."
+    },
+    {
+      "id": "1797823396916-bk3xw1",
+      "timestamp": 1797823396916,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Bybit public WebSocket connected (tickers + 240/D klines)."
+    },
+    {
+      "id": "1797823266870-svlnb6",
+      "timestamp": 1797823266870,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Backtest finished (Trend Rider, BTCUSDT+ETHUSDT+SOLUSDT, 1y): 66 trades, +4.73% return, max DD 12.70%."
+    },
+    {
+      "id": "1797823266784-tnrv7m",
+      "timestamp": 1797823266784,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Backtest finished (Trend Rider, BTCUSDT+ETHUSDT+SOLUSDT, 1y): 66 trades, +4.73% return, max DD 12.70%."
+    },
+    {
+      "id": "1797823226005-8fhj4u",
+      "timestamp": 1797823226005,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Telegram command polling active."
+    },
+    {
+      "id": "1797823225822-7p403u",
+      "timestamp": 1797823225822,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Bybit DEMO private WebSocket connected and authenticated."
+    },
+    {
+      "id": "1797823225294-f1d3xw",
+      "timestamp": 1797823225294,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Bybit public WebSocket connected (tickers + 240/D klines)."
+    },
+    {
+      "id": "1797823163253-usjb3e",
+      "timestamp": 1797823163253,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Connection test succeeded (DEMO). Wallet balance: 61320.28 USDT, clock drift: 4ms."
+    },
+    {
+      "id": "1797823026477-x0e722",
+      "timestamp": 1797823026477,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Bot STOPPED manually."
+    },
+    {
+      "id": "1797823025301-n2765s",
+      "timestamp": 1797823025301,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Bot STARTED in DEMO mode."
+    },
+    {
+      "id": "1797823021961-ycxdic",
+      "timestamp": 1797823021961,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Telegram command polling active."
+    },
+    {
+      "id": "1797823021582-hbj0bl",
+      "timestamp": 1797823021582,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Bybit DEMO private WebSocket connected and authenticated."
+    },
+    {
+      "id": "1797822321278-nmo6tg",
+      "timestamp": 1797822321278,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Telegram notification preferences updated."
+    },
+    {
+      "id": "1797822284632-mhc7ea",
+      "timestamp": 1797822284632,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Telegram notification preferences updated."
+    },
+    {
+      "id": "1797822272600-vrdtms",
+      "timestamp": 1797822272600,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Bybit DEMO private WebSocket connected and authenticated."
+    },
+    {
+      "id": "1797822126857-lrnw5v",
+      "timestamp": 1797822126857,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Bybit DEMO private WebSocket connected and authenticated."
+    },
+    {
+      "id": "1797819938045-sgq63h",
+      "timestamp": 1797819938045,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Backtest finished (Trend Rider, BTCUSDT+ETHUSDT+SOLUSDT, 2y): 149 trades, +16.04% return, max DD 12.70%."
+    },
+    {
+      "id": "1797819866098-62gjze",
+      "timestamp": 1797819866098,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Backtest finished (Trend Rider, BTCUSDT+ETHUSDT+SOLUSDT, 2y): 149 trades, +16.04% return, max DD 12.70%."
+    },
+    {
+      "id": "1797819828292-311zza",
+      "timestamp": 1797819828292,
+      "level": "info",
+      "symbol": "SOLUSDT",
+      "message": "SOL: daily below EMA200, ADX 24.2, waiting for close below 54.62."
+    },
+    {
+      "id": "1797819828291-htkkwp",
+      "timestamp": 1797819828291,
+      "level": "info",
+      "symbol": "ETHUSDT",
+      "message": "ETH: daily below EMA200, ADX 25.1, waiting for close below 1,414.15."
+    },
+    {
+      "id": "1797819828286-ow3v37",
+      "timestamp": 1797819828286,
+      "level": "info",
+      "symbol": "BTCUSDT",
+      "message": "BTC: daily below EMA200, ADX 15.5 is below 20 (chop filter), skipping."
+    },
+    {
+      "id": "1797819827176-qyh00s",
+      "timestamp": 1797819827176,
+      "level": "warn",
+      "symbol": "SYSTEM",
+      "message": "Bybit API keys are not set in server environment variables. Public market data and backtesting work; private trading is disabled until keys are added."
+    },
+    {
+      "id": "1797819827176-itgh8i",
+      "timestamp": 1797819827176,
+      "level": "info",
+      "symbol": "SYSTEM",
+      "message": "Trend Rider initialized in DEMO mode. Evaluating closed candles only."
+    }
+  ]
+}

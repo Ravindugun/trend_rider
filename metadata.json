@@ -1,0 +1,6 @@
+{
+  "name": "Trend Rider",
+  "description": "Automated crypto trend-following trading bot and dashboard connected to the Bybit V5 API with Donchian breakouts, Chandelier trailing stops, strict risk management, and historical backtesting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #0b0e14;
+  --color-surface: #111620;
+  --color-surface-elevated: #161d2a;
+  --color-hairline: #1e2736;
+  --color-hairline-strong: #2b374c;
+  --color-ink: #e6ecf5;
+  --color-ink-muted: #8b98ae;
+  --color-ink-dim: #5e6c82;
+  --color-profit: #22c55e;
+  --color-loss: #ef4444;
+  --color-demo: #f59e0b;
+  --color-mainnet: #dc2626;
+}
+
+@layer base {
+  html {
+    background-color: #0b0e14;
+    color: #e6ecf5;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #0b0e14;
+    color: #e6ecf5;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Refined dark scrollbars for log and table containers */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0e14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #253042;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334158;
+}
